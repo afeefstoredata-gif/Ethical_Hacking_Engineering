@@ -1,0 +1,71 @@
+====Make the Ventoy Persistent====
+https://www.youtube.com/watch?v=sZP57jT45MY
+========================================
+
+https://www.youtube.com/watch?v=z5RwpJn86-U&ab_channel=CodingWithSagar
+
+=====Any Course Free======
+https://digitaldefynd.com/
+=====Any Course Free======
+
+https://osintframework.com/
+
+
+========For get all images APP========
+- autopsy tool
+- Diskdigger
+======================================
+
+Instagram
+- mcyberacademy
+- hackersking.in
+- hack.warden
+- _jhonhammond
+- jackrhysider
+- true.way11
+- cyber_traveller
+
+
+YouTube (Search)
+- https://www.youtube.com/watch?v=lZAoFs75_cs
+- https://www.youtube.com/watch?v=W013Y3UInoQ   ==**==
+- https://www.youtube.com/watch?v=Wbm-a-7zc4g
+- https://www.youtube.com/watch?v=_L3I6hcukaU (Beef Attack)
+- https://www.youtube.com/watch?v=WV4c8aSVXYs (CreatyR)
+- wscubetech
+- don't get caught! hide yourself w/proxychains and tor
+- the bug hunter's methodology Jason Haddix @jhaddix
+- python DNS Sniffer (MITM ARP Spoofing)
+
+- Build Your Own Wi-Fi Hacking Tool (ESP32 Marauder)
+- how to get arrested in 30 min Cracking A GSM Capture file in real time
+- Breaking Down Boundaries - (https://www.youtube.com/watch?v=Ie8fB2L-Dow&ab_channel=YeraldLeiva)
+- TBomb:  https://www.youtube.com/watch?v=uHKLSL34eQ8 (SMS and Call Bombing prank & funny terminal tool)
+- Al-Tool: https://www.youtube.com/watch?v=zgdq6ErscqY
+
+
+Computer Basic & Networking
+- cisco networking academy
+- guru99
+- network chuck (https://www.youtube.com/@NetworkChuck)
+- FreeCodeCamp
+
+Programming & Script
+- https://www.theodinproject.com/
+- W3School
+- Geeks for Geeks
+- computernetworksnotes
+
+Web Application Pentesting & OWASP
+- OWASP official website
+- PortSwigger Academy (Burp Suite)
+- securityheaders.io (Pactice Security)
+- tryhackme (Free Tier)
+- hacktricks
+
+CTF Platform & Practice Labs
+- Hack the Box(Free Tier)
+- OverTheWire
+- VuluHub
+- TryHackMe (Free Rooms)
+- CTFTime
