@@ -1,0 +1,34 @@
+All Subdomain
+--------------------
+subfinder -d certinia.com -o subfinder.txt 
+shodanx subdomain -d certinia.com -ra -o shodax.txt 
+amass enum -active -norecursive -alts -d certinia.com -o amass.txt 
+gobuster dos -d certinia.txt -w /usr/share/wordlists/subdomain_megalist.txt -o gobuster.txt 
+curl -s https://crt.sh/\?q\=%.certinia.com/&output\=json | jq -r '.[].name_value' | sed 's/\*\.//g' | sort -u | tee -a subs_domain.txt
+
+
+curl- s https://otx.alienvault.com/api/v1/indicators/hostname/certinia.com/passive_dns | jq -r '.passive_dns[]?.hostname | grep -E ^[a-zA-Z0-9.-]+.domain.com$ | tee alienvault_subs.txt
+
+curl -s "https://uriscan.io/api/v1/search/?q=domain:certinia.com&size=10000" | jq -r '.results[].page.domain' | tee urlscan_subs.txt
+
+curls "http://web.archive.org/cdx/search/cdx/url=*.certinia.com/"&output=ison&collapse=urlkey" | jq -r'.[1:][].[2]' | grep -Eo "^[a-zA-Z0-9.-]+\.certinial.com$" | sort -u | tee webarchive_subs.txt
+ 
+Filtering live hosts with httprobe 
+-----------------------------------
+cat subs_domain.txt | httprobe -td -title -sc -ip > httprobe_domain.com.txt
+
+cat httprobe_domain.com.txt | awk '{print $1}' > live_subs_domain.com.txt
+
+cat live_subs_domain.com.txt | grep -E1 'asp|php|jsp|jsx|aspx'
+ 
+httprobe -l live_subs_domain.com.txt -ports 80,443,8080,8443,8000,8888,8881,8181,3366,5432,6379,27017,15672,10000, 9090,5900 --threads 80 
+-o alive.txt
+ 
+Nmap:
+--------------
+naabu -l live_subs_domain.com.txt -c 50 -nmaps -o naabuports.txt 
+sudo nmap -sV -sC -iL live_subs_domain.com.txt --script=vuln
+ 
+Nikto: 
+-------------
+nikto -h alive_subdomains.txt -output nikto_results.txt 
